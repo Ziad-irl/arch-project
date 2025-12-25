@@ -1,0 +1,31 @@
+# ===== Intel Quartus / ModelSim generated output =====
+**/db/
+**/incremental_db/
+**/output_files/
+**/simulation/
+
+# Quartus workspace/user-specific files
+**/*.qws
+
+# Backup files
+**/*.bak
+
+# Generated netlists / timing files
+**/*.vo
+**/*.sdo
+**/*.sft
+**/*.xrf
+
+# Simulation dumps / logs
+**/*.vcd
+**/*.out
+
+# Quartus/ModelSim reports
+**/*.rpt
+
+# ===== Report artifacts =====
+# Per request: ignore the entire LaTeX report build folder.
+report/
+
+# ===== Archives =====
+*.zip
